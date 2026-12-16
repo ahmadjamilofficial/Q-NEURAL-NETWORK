@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snake-scratch-ai"
+version = "1.0.0"
+description = "Self-learning Snake AI powered by a pure NumPy neural network from scratch."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24.0",
+    "pygame>=2.5.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.scripts]
+snake-ai = "snake_ai.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

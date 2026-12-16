@@ -1,0 +1,6 @@
+{
+  "name": "Scratch Snake AI",
+  "description": "Self-learning Snake AI powered by a from-scratch neural network with 1,000-run Deep Q-Learning, live accuracy telemetry, and exportable Python codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
